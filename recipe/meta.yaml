@@ -3,7 +3,7 @@
 
 package:
   name: r-pzfx
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9dd9871e8ae0066ebd9c0edbdcda7e421c87a600cb17c768a2d2c24547e747c3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
